@@ -1,0 +1,16 @@
+What is Laravel?
+Laravel is a popular PHP framework that helps developers build web applications faster and cleaner. Think of it like a toolkit—it gives you all the common pieces you need (like user login, database handling, and routing) so you don’t have to start from scratch every time.
+
+Why do developers use Laravel?
+Because it makes life easier! Instead of writing the same code over and over, Laravel handles the boring stuff for you. It’s also well-organized, secure by default, and has a huge community—so help is always nearby.
+
+How is Laravel different from plain PHP?
+Plain PHP is like building a house with just a hammer and nails—you can do it, but it takes longer and gets messy fast. Laravel is like using pre-cut wood, blueprints, and power tools. You still build the house, but smarter and faster.
+
+Five great things about Laravel:
+
+Eloquent ORM – interact with your database using simple PHP syntax instead of raw SQL
+Blade templating – clean, lightweight way to build dynamic HTML
+Built-in authentication – login, registration, and password reset out of the box
+Powerful routing – define clean and expressive URL structures
+Artisan CLI – command-line tool that automates repetitive tasks
